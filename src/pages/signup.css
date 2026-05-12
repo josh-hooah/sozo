@@ -1,0 +1,10 @@
+.main-signup{
+    display: flex;
+}
+
+@media screen and (max-width: 750px) {
+    .main-signup {
+        flex-direction: row-reverse;
+        flex-wrap: wrap-reverse;
+    }
+}
