@@ -18,7 +18,7 @@ import "./signup.css";
 import BusinessIcon from "@mui/icons-material/Business";
 import Visibility from "@mui/icons-material/Visibility";
 import VisibilityOff from "@mui/icons-material/VisibilityOff";
-import { Link, Navigate } from "react-router-dom";
+import { Link } from "react-router-dom";
 
 const steps = ["Personal Info", "Business Info", "Verification", "Review"];
 

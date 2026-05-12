@@ -19,7 +19,7 @@ const randomItems = (items, count) => {
 };
 
 const Feed = () => {
-  const followedBusinessIds = []; // mock: no followed businesses yet
+  const followedBusinessIds = useMemo(() => [], []); // mock: no followed businesses yet
 
   const feedItems = useMemo(() => {
     const source =
