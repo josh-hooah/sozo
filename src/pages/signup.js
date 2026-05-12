@@ -144,9 +144,9 @@ export default function Signup() {
   return (
     <Box sx={{ minHeight: "100vh", bgcolor: "var(--bg)", color: "var(--text)", p: 4 }} className="signup-grid">
       <DarkPaper elevation={10}>
-        <Grid className='main-signup'>
+        <Grid container className='main-signup'>
 
-          <Grid className='left-panel' item xs={12} md={5} sx={{ p: 6, background: "linear-gradient(135deg, var(--surface), var(--bg))" }}>
+          <Grid className='left-panel' size={{ xs: 12, md: 5 }} sx={{ p: 6, background: "linear-gradient(135deg, var(--surface), var(--bg))" }}>
             <BusinessIcon sx={{ fontSize: 40, color: "var(--accent)", mb: 2 }} />
             <Typography variant="h4" fontWeight="bold" gutterBottom>
               You’re creating <span style={{ color: "var(--accent)" }}>your business space</span> on SOZO
@@ -163,7 +163,7 @@ export default function Signup() {
           </Grid>
 
 
-          <Grid item xs={12} md={7} sx={{ p: 6 }}>
+          <Grid size={{ xs: 12, md: 7 }} sx={{ p: 6 }}>
             {/* // that fine stepper thing at the top */}
             <Stepper activeStep={activeStep} alternativeLabel>
               {steps.map((label) => (
@@ -235,9 +235,9 @@ export default function Signup() {
                   <Input fullWidth label="Business Name" name="businessName" onChange={handleChange} sx={{ mb: 3 }} />
 
                   <Grid container spacing={2}>
-                    <Grid item xs={4}><Input fullWidth label="Country" name="country" onChange={handleChange} /></Grid>
-                    <Grid item xs={4}><Input fullWidth label="State" name="state" onChange={handleChange} /></Grid>
-                    <Grid item xs={4}><Input fullWidth label="City" name="city" onChange={handleChange} /></Grid>
+                    <Grid size={{ xs: 4 }}><Input fullWidth label="Country" name="country" onChange={handleChange} /></Grid>
+                    <Grid size={{ xs: 4 }}><Input fullWidth label="State" name="state" onChange={handleChange} /></Grid>
+                    <Grid size={{ xs: 4 }}><Input fullWidth label="City" name="city" onChange={handleChange} /></Grid>
                   </Grid>
 
                   <Input
@@ -245,9 +245,11 @@ export default function Signup() {
                     fullWidth
                     label="Staff Size"
                     name="staff"
+                    value={form.staff}
                     onChange={handleChange}
                     sx={{ mt: 3 }}
                   >
+                    <MenuItem value="">Select Staff Size</MenuItem>
                     <MenuItem value="1-5">1-5</MenuItem>
                     <MenuItem value="6-20">6-20</MenuItem>
                     <MenuItem value="21-50">21-50</MenuItem>

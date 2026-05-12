@@ -331,9 +331,9 @@ export default function Dashboard() {
                   <Typography variant="h5" mb={3}>Overview</Typography>
 
                   {/* CHART */}
-                  <Box mt={4} height={400}>
+                  <Box mt={4} height={400} sx={{ minWidth: 0, minHeight: 0 }}>
                     <Typography variant="h6" mb={2} sx={{ color: "var(--text)" }}>Performance Metrics</Typography>
-                    <ResponsiveContainer width="100%" height="100%">
+                    <ResponsiveContainer width="100%" height={400} minWidth={0} minHeight={0}>
                       <LineChart data={data}>
                         <XAxis dataKey="day" stroke="var(--text-muted)" />
                         <YAxis stroke="var(--text-muted)" />
@@ -355,7 +355,7 @@ export default function Dashboard() {
                     <CardContent>
                       <Typography variant="h6" mb={2}>Add Team Member</Typography>
                       <Grid container spacing={2} alignItems="center">
-                        <Grid item xs={12} md={5}>
+                        <Grid size={{ xs: 12, md: 5 }}>
                           <TextField
                             fullWidth
                             label="Staff Name"
@@ -366,7 +366,7 @@ export default function Dashboard() {
                             inputProps={{ style: { color: "var(--text)" } }}
                           />
                         </Grid>
-                        <Grid item xs={12} md={5}>
+                        <Grid size={{ xs: 12, md: 5 }}>
                           <TextField
                             fullWidth
                             label="Role"
@@ -377,7 +377,7 @@ export default function Dashboard() {
                             inputProps={{ style: { color: "var(--text)" } }}
                           />
                         </Grid>
-                        <Grid item xs={12} md={2}>
+                        <Grid size={{ xs: 12, md: 2 }}>
                           <Button
                             fullWidth
                             variant="contained"
