@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/josh-hooah/sozo.git/static/css/main.a7b5ea50.css",
+    "main.js": "/josh-hooah/sozo.git/static/js/main.ced77e44.js",
+    "static/js/453.e22f11be.chunk.js": "/josh-hooah/sozo.git/static/js/453.e22f11be.chunk.js",
+    "static/media/s4-removebg-preview.png": "/josh-hooah/sozo.git/static/media/s4-removebg-preview.072b8f7e112c6c9942f5.png",
+    "index.html": "/josh-hooah/sozo.git/index.html",
+    "main.a7b5ea50.css.map": "/josh-hooah/sozo.git/static/css/main.a7b5ea50.css.map",
+    "main.ced77e44.js.map": "/josh-hooah/sozo.git/static/js/main.ced77e44.js.map",
+    "453.e22f11be.chunk.js.map": "/josh-hooah/sozo.git/static/js/453.e22f11be.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a7b5ea50.css",
+    "static/js/main.ced77e44.js"
+  ]
+}
